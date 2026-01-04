@@ -572,7 +572,7 @@ export default function App() {
               </span>
             </div>
             <p className="text-xl text-slate-400 font-medium max-w-sm leading-relaxed mb-12">
-              World's first open-source independent nutrition auditing platform. Deciphering chemical truths since 2024.
+              India's first open-source independent nutrition auditing platform. Deciphering chemical truths since 2024.
             </p>
             <div className="flex gap-6">
                {[Globe, TrendingUp, Zap].map((Icon, i) => (
